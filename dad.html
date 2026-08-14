@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="km" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تایبەت بۆ نازدارترین باوکی جیهان 👑♥️</title>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: radial-gradient(circle at center, #1a162b 0%, #08060c 100%);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* کارتی سەرەکی شاهانە */
+        .card {
+            width: 100%;
+            max-width: 480px;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border-radius: 35px;
+            border: 1px solid rgba(234, 179, 8, 0.3);
+            box-shadow: 0 0 50px rgba(234, 179, 8, 0.15),
+                        inset 0 0 20px rgba(255, 255, 255, 0.02);
+            padding: 40px 25px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* تاجی سەرەکی */
+        .crown-icon {
+            font-size: 80px;
+            margin-bottom: 10px;
+            filter: drop-shadow(0 0 20px rgba(234, 179, 8, 0.8));
+            animation: floatCrown 3s infinite ease-in-out;
+        }
+
+        @keyframes floatCrown {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        h1 {
+            font-size: 26px;
+            background: linear-gradient(135deg, #fef08a 0%, #eab308 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        p.subtitle {
+            color: #d1d5db;
+            font-size: 15px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        /* سندوقی خەسڵەتەکانی باوک */
+        .traits-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 35px;
+            text-align: right;
+        }
+
+        .trait-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 16px 20px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border-right: 4px solid #eab308;
+            transition: transform 0.3s ease;
+        }
+
+        .trait-box:hover {
+            transform: translateX(-5px);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .trait-icon {
+            font-size: 32px;
+        }
+
+        .trait-text h3 {
+            font-size: 16px;
+            color: #fef08a;
+        }
+
+        .trait-text p {
+            font-size: 13px;
+            color: #9ca3af;
+            margin-top: 2px;
+        }
+
+        /* دوگمەی دەستخۆشی شاهانە */
+        .btn-royal {
+            background: linear-gradient(135deg, #eab308 0%, #ca8a04 100%);
+            color: #000;
+            border: none;
+            padding: 16px 40px;
+            font-size: 17px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 0 30px rgba(234, 179, 8, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-royal:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 45px rgba(234, 179, 8, 0.7);
+        }
+
+        /* پەیامی شاراوەی سوپڕایز */
+        .surprise-msg {
+            display: none;
+            margin-top: 25px;
+            padding: 20px;
+            background: rgba(234, 179, 8, 0.1);
+            border-radius: 20px;
+            border: 1px dashed #eab308;
+            animation: fadeIn 0.8s ease forwards;
+            }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .surprise-msg p {
+            font-size: 16px;
+            color: #fef08a;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="crown-icon">👑</div>
+
+        <h1>تاجی سەرم باوکی ئازیزم</h1>
+        <p class="subtitle">تۆ نەک تەنها باوکێکیت، بەڵکو ستون و مەزنترین قەڵای هەموو سەرکەوتنەکانی ژیانمی... 🌟</p>
+
+        <!-- سندوقی سیفەتەکان -->
+        <div class="traits-container">
+            <div class="trait-box">
+                <div class="trait-icon">🛡️</div>
+                <div class="trait-text">
+                    <h3>چەتری ئارامی</h3>
+                    <p>هەمیشە لە پشت سەرم بوویت کاتێک سەختییەکانی ژیان ڕوویان تێکردووم.</p>
+                </div>
+            </div>
+
+            <div class="trait-box">
+                <div class="trait-icon">🦅</div>
+                <div class="trait-text">
+                    <h3>مامۆستا و ڕێنیشاندەر</h3>
+                    <p>فێرت کردم چۆن بە سەربەرزی بژیم و کۆڵ نەدەم.</p>
+                </div>
+            </div>
+
+            <div class="trait-box">
+                <div class="trait-icon">🤍</div>
+                <div class="trait-text">
+                    <h3>بێمنەتترین خۆشەویستی</h3>
+                    <p>تەنها دڵێک کە بە بێ بەرامبەر هەموو تەمەنی بەخشی بە ئێمە.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- دوگمەی دیاری -->
+        <button class="btn-royal" onclick="showSurprise()">کلیک بکە بۆ دیاری باوکم ✨</button>
+
+        <!-- پەیامی سوپڕایز کاتێک کلیک دەکات -->
+        <div class="surprise-msg" id="msg">
+            <p>خوای گەورە لە تەمەنت بەزیاد بکات و سەلامەتت بکات بۆمان. سێبەری تۆ لەسەر سەرمان بەرزترین شانازی ژیانمانە! دەست و چاوەکانت ماچ دەکەم باوکە گیان ♥️🤲</p>
+        </div>
+    </div>
+
+    <script>
+        function showSurprise() {
+            // دەرخستنی پەیامەکە
+            document.getElementById('msg').style.display = 'block';
+
+            // تێکردنی بارانی زێڕینی درەوشاوە (Gold Confetti)
+            var count = 200;
+            var defaults = { origin: { y: 0.7 } };
+
+            function fire(particleRatio, opts) {
+              confetti(Object.assign({}, defaults, opts, {
+                particleCount: Math.floor(count * particleRatio),
+                colors: ['#eab308', '#fef08a', '#ffffff', '#ca8a04']
+              }));
+            }
+
+            fire(0.25, { spread: 26, startVelocity: 55 });
+            fire(0.2, { spread: 60 });
+            fire(0.35, { spread: 100, decay: 0.91, scalar: 0.8 });
+            fire(0.1, { spread: 120, startVelocity: 25, decay: 0.92, scalar: 1.2 });
+            fire(0.1, { spread: 120, startVelocity: 45 });
+        }
+    </script>
+</body>
+</html>
